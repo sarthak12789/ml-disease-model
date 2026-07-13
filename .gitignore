@@ -1,0 +1,9 @@
+venv/
+.vscode/
+__pycache__/
+uploads/
+cached_train_images/
+cached_val_images/
+*.pyc
+Skin Cancer Dataset/
+train.py
